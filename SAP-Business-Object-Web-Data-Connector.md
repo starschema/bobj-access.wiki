@@ -56,3 +56,5 @@ In the WDC code we only need to set up only two callbacks, the rows and the colu
 We also set up the state machine and the Jade template for getting WSDL url and credentials as user input. They can be checked in the [Starschema Tableau Web Table Connector repository](https://github.com/starschema/tableau-web-table-connector).
 
 And finally let's see it in action:
+
+![](https://drive.google.com/file/d/0B8CaYjMipMNvQ2NId245RmtKQ0U/view?usp=sharing)
