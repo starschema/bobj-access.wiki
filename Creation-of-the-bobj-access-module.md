@@ -6,6 +6,8 @@ In SAP Business Objects there is an option to publish the reports as Web Service
 
 First let's se how to publish a Web Intelligence report as a web service. It is quite straightforward after one figures out that only the applet and the rich client are capable of doing it and where to right click. To get the Publish as a web service option you need to right click on the edge of the data in the report.
 
+![Video](https://drive.google.com/file/d/0B8CaYjMipMNvMnpEb2l6M3FKR1k/view?usp=sharing)
+
 After we published the report we can get the url of its WSDL and go on with actual coding.
 
 ### Getting the data
