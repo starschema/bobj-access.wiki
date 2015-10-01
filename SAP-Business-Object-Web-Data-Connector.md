@@ -57,4 +57,4 @@ We also set up the state machine and the Jade template for getting WSDL url and 
 
 And finally let's see it in action:
 
-![](https://drive.google.com/file/d/0B8CaYjMipMNvQ2NId245RmtKQ0U/view?usp=sharing)
+![](http://www.virtdb.com/images/bo-wdc-tableau.gif)
